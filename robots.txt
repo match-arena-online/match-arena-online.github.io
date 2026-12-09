@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://match-arena-online.github.io/sitemap.xml
